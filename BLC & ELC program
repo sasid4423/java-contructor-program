@@ -1,0 +1,15 @@
+-->B.L.C<--
+
+public Employe{
+private int empID;
+private String empDsg;
+private String empName;
+private double salary;
+private int performRating;
+
+public Employee(int empID,String empDsg,String empName,double salary,int performRating){
+       this.empID = empID;
+       this.empDsg = empDsg;
+       this.empName = empName;
+       this.salary = salary;
+       th
