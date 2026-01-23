@@ -12,4 +12,61 @@ public Employee(int empID,String empDsg,String empName,double salary,int perform
        this.empDsg = empDsg;
        this.empName = empName;
        this.salary = salary;
-       th
+       this.performRating = performRating;
+
+//Getter
+
+public int getEmpID(){
+    return empID;
+}
+public String getEmpDsg(){
+     return empDsg;
+}
+public String getEmpName(){
+     return empName;
+}
+public double getSalary(){
+    return salary;
+}
+public int performRating(){
+     return performRating;
+}
+
+// Setters
+public void setEmpID(int empID){
+   this.empID = empID;
+}
+public void setEmpDsg(String empDsg){
+   this.empDsg = empDsg;
+}
+public void setEmpName(String empName){
+  this.empName = empName;
+}
+public void setSalary(double salary){
+   this.salary = salary;
+}
+public void setPerformRating(int performRating){
+    this.performaRating;
+}
+}
+}
+
+
+Create new class for ELC?
+-->E.L.C,--
+
+public Employee1{
+public static void main(String [] args){
+Emplyee x = new Employee(4,"Sasi","S.D",30000.00,5);
+System.out.println("Employee ID:"+x.getempID);
+System.out.println("Employee Name:"+x.getempName);
+System.out.println("Employee Dsg:"+x.getempDsg);
+System.out.println("Employee Salary :"+x.getsalary);
+System.out.println("Performance Rating:"+x.getperformRating);
+}
+}
+
+
+
+
+
